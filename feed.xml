@@ -5,7 +5,14 @@
 <link rel="self" href="https://scriberosi.github.io/hello-weather-site/feed.xml"/>
 <id>https://scriberosi.github.io/hello-weather-site/</id>
 <author><name>Hello Weather — Climate Magazine</name></author>
-<updated>2026-10-01T00:00:00Z</updated>
+<updated>2026-11-01T00:00:00Z</updated>
+<entry>
+<title>A cold, often dry November</title>
+<link href="https://scriberosi.github.io/hello-weather-site/issues/2026-11.html"/>
+<id>https://scriberosi.github.io/hello-weather-site/issues/2026-11.html</id>
+<updated>2026-11-01T00:00:00Z</updated>
+<summary>November was colder than both comparison periods, with slightly less rain than usual and more days of frost than normal.</summary>
+</entry>
 <entry>
 <title>A mild and notably wet October</title>
 <link href="https://scriberosi.github.io/hello-weather-site/issues/2026-10.html"/>
